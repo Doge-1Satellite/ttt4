@@ -1,0 +1,161 @@
+﻿<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: Server - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\Administrator\AppData\Local\Temp\RSPAE9B.tmp" with contents
+[
+/nologo /MD /w /W0 /GX /Zd /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_AFXDLL" /FR"Release/" /Fp"Release/Server.pch" /Yu"stdafx.h" /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\AudioManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\ChatManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\ClientSocket.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\DllManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\FileManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\GetNetState.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\KernelManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\KeyboardManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\Manager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\ProxyManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\QQInfoManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\RegeditOpt.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\Registry.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\RegManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\ScreenManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\SerManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\Server.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\ShellManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\SysInfo.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\SystemManager.cpp"
+"C:\Users\Administrator\Desktop\Emin摩纳哥源码2025.4.3\Emin摩纳哥源码\Server\common\TelegramManager.cpp"
+]
+Creating command line "cl.exe @C:\Users\Administrator\AppData\Local\Temp\RSPAE9B.tmp" 
+Creating temporary file "C:\Users\Administrator\AppData\Local\Temp\RSPAE9C.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /nologo /subsystem:windows /dll /incremental:no /pdb:"Release/Server.pdb" /machine:I386 /nodefaultlib:"libcmt" /out:"Release/Server.dll" /implib:"Release/Server.lib" /mapinfo:lines 
+".\Release\Audio.obj"
+".\Release\AudioManager.obj"
+".\Release\Buffer.obj"
+".\Release\ChatManager.obj"
+".\Release\cJSON.obj"
+".\Release\ClientSocket.obj"
+".\Release\Dialupass.obj"
+".\Release\DllManager.obj"
+".\Release\FileFinder.obj"
+".\Release\FileManager.obj"
+".\Release\GetNetState.obj"
+".\Release\KernelManager.obj"
+".\Release\KeyboardManager.obj"
+".\Release\Manager.obj"
+".\Release\Myfunction.obj"
+".\Release\Path.obj"
+".\Release\ProxyManager.obj"
+".\Release\QQInfoManager.obj"
+".\Release\RegEditEx.obj"
+".\Release\RegeditOpt.obj"
+".\Release\Registry.obj"
+".\Release\RegManager.obj"
+".\Release\ScreenManager.obj"
+".\Release\ScreenSpy.obj"
+".\Release\SerManager.obj"
+".\Release\Server.obj"
+".\Release\ShellManager.obj"
+".\Release\StdAfx.obj"
+".\Release\SysInfo.obj"
+".\Release\SystemManager.obj"
+".\Release\TelegramManager.obj"
+".\Release\until.obj"
+".\Release\XvidEnc.obj"
+".\Release\ZXPortMap.obj"
+".\Release\Server.res"
+]
+Creating command line "link.exe @C:\Users\Administrator\AppData\Local\Temp\RSPAE9C.tmp"
+<h3>Output Window</h3>
+Compiling...
+AudioManager.cpp
+ChatManager.cpp
+ClientSocket.cpp
+DllManager.cpp
+FileManager.cpp
+GetNetState.cpp
+KernelManager.cpp
+KeyboardManager.cpp
+Manager.cpp
+ProxyManager.cpp
+QQInfoManager.cpp
+RegeditOpt.cpp
+Registry.cpp
+RegManager.cpp
+ScreenManager.cpp
+SerManager.cpp
+Server.cpp
+ShellManager.cpp
+SysInfo.cpp
+SystemManager.cpp
+Generating Code...
+Compiling...
+TelegramManager.cpp
+Generating Code...
+Linking...
+   Creating library Release/Server.lib and object Release/Server.exp
+Creating temporary file "C:\Users\Administrator\AppData\Local\Temp\RSPB852.tmp" with contents
+[
+/nologo /o"Release/Server.bsc" 
+".\Release\StdAfx.sbr"
+".\Release\Audio.sbr"
+".\Release\AudioManager.sbr"
+".\Release\Buffer.sbr"
+".\Release\ChatManager.sbr"
+".\Release\cJSON.sbr"
+".\Release\ClientSocket.sbr"
+".\Release\Dialupass.sbr"
+".\Release\DllManager.sbr"
+".\Release\FileFinder.sbr"
+".\Release\FileManager.sbr"
+".\Release\GetNetState.sbr"
+".\Release\KernelManager.sbr"
+".\Release\KeyboardManager.sbr"
+".\Release\Manager.sbr"
+".\Release\Myfunction.sbr"
+".\Release\Path.sbr"
+".\Release\ProxyManager.sbr"
+".\Release\QQInfoManager.sbr"
+".\Release\RegEditEx.sbr"
+".\Release\RegeditOpt.sbr"
+".\Release\Registry.sbr"
+".\Release\RegManager.sbr"
+".\Release\ScreenManager.sbr"
+".\Release\ScreenSpy.sbr"
+".\Release\SerManager.sbr"
+".\Release\Server.sbr"
+".\Release\ShellManager.sbr"
+".\Release\SysInfo.sbr"
+".\Release\SystemManager.sbr"
+".\Release\TelegramManager.sbr"
+".\Release\until.sbr"
+".\Release\XvidEnc.sbr"
+".\Release\ZXPortMap.sbr"]
+Creating command line "bscmake.exe @C:\Users\Administrator\AppData\Local\Temp\RSPB852.tmp"
+Creating browse info file...
+<h3>Output Window</h3>
+Creating temporary file "C:\Users\Administrator\AppData\Local\Temp\RSPBAB4.bat" with contents
+[
+@echo off
+copy /Y Release\Server.dll ..\Install\Server.dll
+cd ..\Install
+ShellCode.bat
+]
+Creating command line "C:\Users\Administrator\AppData\Local\Temp\RSPBAB4.bat"
+
+已复制         1 个文件。
+已复制         1 个文件。
+
+
+
+<h3>Results</h3>
+Server.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>
